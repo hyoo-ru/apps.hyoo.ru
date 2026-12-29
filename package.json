@@ -1,6 +1,6 @@
 {
   "name": "hyoo_apps",
-  "version": "0.0.20261228172856",
+  "version": "0.0.20261229153625",
   "exports": {
     "node": {
       "import": "./node.mjs",
